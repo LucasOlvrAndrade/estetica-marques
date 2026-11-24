@@ -21,7 +21,7 @@ export const Rotas = (function () {
   'use strict';
 
   const $ = UI.$;
-  const NOME_SITE = 'PK Estética Automotiva';
+  const NOME_SITE = 'Estética Marques';
   const PAGINA_INICIAL = 'inicio';
   const MIDIA_DESKTOP = window.matchMedia('(min-width: 1024px)');
   const movimentoReduzido = window.matchMedia('(prefers-reduced-motion: reduce)');

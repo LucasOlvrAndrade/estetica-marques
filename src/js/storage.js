@@ -839,7 +839,7 @@ export const AppStorage = (function () {
       throw new Error('Arquivo inválido: o conteúdo não é um JSON válido.');
     }
     if (!backup || backup.app !== 'pk-estetica' || typeof backup.dados !== 'object' || !backup.dados) {
-      throw new Error('Arquivo inválido: este não é um backup da PK Estética Automotiva.');
+      throw new Error('Arquivo inválido: este não é um backup da Estética Marques.');
     }
 
     // Só aceita chaves conhecidas, para ninguém injetar dados estranhos.

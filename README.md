@@ -1,11 +1,14 @@
-# PK Estética Automotiva
+# Estética Marques
 
 Trabalho final da disciplina **Desenvolvimento de Interfaces** (2026).
 
 
 Aplicação web de uma estética automotiva: o cliente descobre o serviço certo para o carro, vê o preço
 fechado, agenda, acompanha cada etapa pelo celular, avalia e acumula fidelidade. O lado da estética
-fica nas páginas **Atendimento** e **Painel** do menu lateral. Publicado em **https://pkestetica.lucas-andrade.dev**.
+fica nas páginas **Atendimento** e **Painel** do menu lateral. Publicado em **https://estetica.lucas-andrade.dev**.
+
+Desenvolvido com auxílio do **Claude Code** (IA da Anthropic); cada pedido feito à IA está registrado no
+[`PROMPTS.md`](PROMPTS.md).
 
 Identidade **Black Chrome**: pretos em camadas, títulos e logo cromados, um único acento verde neon
 (`#39FF88`), tipografia Saira Extra Condensed + Manrope, e o tema claro **Silver**.

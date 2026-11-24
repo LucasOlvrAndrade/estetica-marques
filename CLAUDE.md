@@ -1,4 +1,4 @@
-# CLAUDE.md: PK Estética Automotiva
+# CLAUDE.md: Estética Marques
 
 > Este arquivo é lido automaticamente pela IA (Claude Code) no início de cada sessão.
 > Ele guarda o contexto do produto e as regras técnicas que valem para **todas** as etapas do projeto.
@@ -10,7 +10,7 @@ Trabalho final da disciplina **Desenvolvimento de Interfaces**. O grupo está ap
 
 ## Produto
 
-- **Nome:** PK Estética Automotiva: aplicação web para uma estética automotiva.
+- **Nome:** Estética Marques: aplicação web para uma estética automotiva.
 - **Visão:** "Transformar o cuidado e a valorização automotiva em uma experiência simples, transparente e digital."
 - **Problema:** donos de veículos têm dificuldade em achar estéticas confiáveis, com preço transparente,
   padrão técnico e agendamento prático.
@@ -66,7 +66,7 @@ Trabalho final da disciplina **Desenvolvimento de Interfaces**. O grupo está ap
      página pelo código, use `Rotas.ir('agendar')` (nunca `scrollIntoView` até a seção). Links internos usam
      `href="#/pagina"`. Página nova = nova `<section>` + item em `Rotas.PAGINAS` + link no menu lateral.
    - **Identidade Black Chrome:** cores, fontes e medidas só pelos tokens do `style.css` (seção 1 e 9).
-     Acento único: `--cor-neon` (status, foco, CTA em hover). Cromo: `--cromo`. Logo: `<use href="#pk-monograma">`.
+     Acento único: `--cor-neon` (status, foco, CTA em hover). Cromo: `--cromo`. Logo: `<use href="#monograma">`.
    - Toda mudança de dado chama `UI.avisarMudanca()`; quem mostra dados usa `UI.aoMudarDados()`.
 
    - O `index.html` carrega **um único** `<script type="module" src="/src/main.js">`. Cada arquivo diz de

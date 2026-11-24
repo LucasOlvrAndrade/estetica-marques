@@ -1,4 +1,4 @@
-# Product Vision Canvas: PK Estética Automotiva
+# Product Vision Canvas: Estética Marques
 
 **Visão:** "Transformar o cuidado e a valorização automotiva em uma experiência simples, transparente e digital."
 

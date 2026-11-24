@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 124 72" role="img" aria-labelledby="t">
-  <title id="t">Monograma PK da PK Estética Automotiva</title>
-  <!-- Monograma "PK" cromado: letras retas e chanfradas, inclinadas 12° (ângulo de corrida).
-       Um único contorno (P com o "furo" e K inteiro): bordas lisas e o cromo contínuo nas duas letras.
+  <title id="t">Monograma EM da Estética Marques</title>
+  <!-- Monograma "EM" cromado: letras retas e chanfradas, inclinadas 12° (ângulo de corrida).
+       Um único contorno com as duas letras: bordas lisas e o cromo contínuo nas duas letras.
        Feito só com formas: não depende de fonte. -->
   <defs>
     <linearGradient id="cromo" x1="0" y1="0" x2="0" y2="1">
@@ -15,7 +15,7 @@
   </defs>
   <g fill="url(#cromo)">
     <g transform="translate(14 0) skewX(-12)">
-      <path fill-rule="evenodd" d="M8 8H46L56 18V32L46 42H21V64H8ZM21 19V31H40L43 28V22L40 19ZM62 8H75V30L96 8H112L87.2 34.7L112 64H96L75 43V64H62Z" />
+      <path fill-rule="evenodd" d="M18 8H50V19H21V30.5H44V41.5H21V53H50V64H18L8 54V18ZM56 8H68L84 30L100 8H112V64H100V28L84 50L68 28V64H56Z" />
     </g>
   </g>
 </svg>

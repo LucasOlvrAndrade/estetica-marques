@@ -1,8 +1,8 @@
 {
-  "name": "pk-estetica-automotiva",
+  "name": "estetica-marques",
   "version": "2.0.0",
   "private": true,
-  "description": "PK Estética Automotiva: trabalho final de Desenvolvimento de Interfaces",
+  "description": "Estética Marques: trabalho final de Desenvolvimento de Interfaces",
   "type": "module",
   "scripts": {
     "dev": "vite",

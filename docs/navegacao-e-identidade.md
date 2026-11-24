@@ -14,7 +14,7 @@ Este guia explica as duas últimas mudanças grandes do site:
 | Uma página só, com rolagem até cada seção | Uma página por vez, com endereço próprio: `#/servicos`, `#/agendar`... |
 | Menu no topo (hambúrguer no celular) | Menu **lateral** fixo à esquerda, com ícone e nome. Pode ser **recolhido** (só ícones). No celular, vira uma **gaveta** |
 | Botão "Modo Estética" mostrava telas escondidas | Páginas **Atendimento** (check-in, etapas, entrega) e **Painel** (métricas e dados de demonstração), no grupo "Estética" do menu |
-| Amarelo PK + fonte Archivo | Preto em camadas, títulos e logo **cromados**, verde neon `#39FF88` como único acento, fontes Saira Extra Condensed + Manrope |
+| Amarelo antigo + fonte Archivo | Preto em camadas, títulos e logo **cromados**, verde neon `#39FF88` como único acento, fontes Saira Extra Condensed + Manrope |
 
 Nenhuma funcionalidade foi removida e os dados do LocalStorage continuam os mesmos (chaves `estetica:*`).
 A única preferência nova é `menuRecolhido`, salva dentro de `estetica:preferencias`.
@@ -26,7 +26,7 @@ A única preferência nova é `menuRecolhido`, salva dentro de `estetica:prefere
 **Criados**
 - `src/js/rotas.js`: roteador por hash e menu lateral.
 - `src/js/movimento.js`: contadores, antes × depois, botões magnéticos, rolagem suave.
-- `src/assets/logo/pk-monograma.svg` e `src/assets/logo/pk-logo-completo.svg`: o logo.
+- `src/assets/logo/monograma.svg` e `src/assets/logo/logo-completo.svg`: o logo.
 - `docs/navegacao-e-identidade.md` (este arquivo).
 
 **Alterados**
@@ -64,7 +64,7 @@ Os blocos do arquivo:
 3. **`mostrar(id)`**: coloca o atributo `hidden` em todas as seções e tira só da página escolhida.
    Também:
    - marca o link do menu com `aria-current="page"`;
-   - troca o título da aba ("Agendar: PK Estética Automotiva");
+   - troca o título da aba ("Agendar: Estética Marques");
    - volta a rolagem para o topo;
    - liga a classe `.pagina-entrando` (a transição).
 4. **`ir(id)`**: o que os botões internos usam (ex.: `Rotas.ir('agendar')`). Grava o endereço novo com
@@ -97,8 +97,8 @@ Os blocos do arquivo:
   as fontes. O tema Silver (claro) só redefine esses valores.
 - **Texto cromado:** `background-clip: text` faz o degradê aparecer só dentro das letras. Uma segunda
   camada, a "luz de inspeção", atravessa o título uma vez quando ele aparece (`@keyframes varrer-cromo`).
-- **Logo:** desenhado uma vez no topo do `<body>` (`<symbol id="pk-monograma">`) e reaproveitado com
-  `<use href="#pk-monograma">` no menu, no rodapé e na abertura.
+- **Logo:** desenhado uma vez no topo do `<body>` (`<symbol id="monograma">`) e reaproveitado com
+  `<use href="#monograma">` no menu, no rodapé e na abertura.
 - **Botões:** inclinados com `skewX(-10deg)`, como uma faixa de corrida. O aperto usa a propriedade
   `scale` e o efeito ímã usa `translate`. São propriedades separadas, então uma não apaga a outra.
 - **Antes × depois:** as duas "fotos" são degradês CSS. O controle é um `<input type="range">` de verdade

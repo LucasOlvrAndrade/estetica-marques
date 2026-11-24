@@ -491,7 +491,7 @@ export const Intro3D = (function () {
       const distancia = 13 - p * 5.2;
       const altura = 0.55 + p * 1.0;
       camera.position.set(Math.cos(angulo) * distancia, altura, Math.sin(angulo) * distancia);
-      // Olhar um pouco abaixo do carro o deixa na metade de cima da tela (a marca PK fica embaixo)
+      // Olhar um pouco abaixo do carro o deixa na metade de cima da tela (a marca EM fica embaixo)
       camera.lookAt(0.2, 0.05, 0);
 
       // Faróis e lanternas

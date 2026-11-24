@@ -197,7 +197,7 @@ export const Agenda = (function () {
   }
 
   /**
-   * Protocolo legível para o cliente: PK + data + 4 caracteres (ex.: PK261116-7QXA).
+   * Protocolo legível para o cliente: EM + data + 4 caracteres (ex.: EM261116-7QXA).
    * @param {Date} [base]
    * @returns {string}
    */
@@ -205,7 +205,7 @@ export const Agenda = (function () {
     const d = base || new Date();
     const data = String(d.getFullYear()).slice(2) + String(d.getMonth() + 1).padStart(2, '0') + String(d.getDate()).padStart(2, '0');
     const sufixo = Math.random().toString(36).slice(2, 6).toUpperCase().padEnd(4, '0');
-    return 'PK' + data + '-' + sufixo;
+    return 'EM' + data + '-' + sufixo;
   }
 
   /* =====================================================================

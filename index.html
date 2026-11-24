@@ -5,12 +5,12 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta
       name="description"
-      content="PK Estética Automotiva: cuidado técnico com padrão de fábrica, preço transparente, agendamento online e acompanhamento 100% digital do seu veículo."
+      content="Estética Marques: cuidado técnico com padrão de fábrica, preço transparente, agendamento online e acompanhamento 100% digital do seu veículo."
     />
     <meta name="theme-color" content="#000000" />
-    <title>PK Estética Automotiva</title>
-    <!-- Favicon: o monograma PK embutido como SVG (data URI), sem arquivo extra -->
-    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20124%2072'%3E%3Crect%20width='124'%20height='72'%20rx='8'%20fill='%23000'/%3E%3Cg%20fill='%23e4e6ea'%20transform='translate(14%200)%20skewX(-12)'%3E%3Crect%20x='8'%20y='8'%20width='13'%20height='56'/%3E%3Cpath%20d='M21%208h25l10%2010v14l-10%2010H21V31h19l3-3v-6l-3-3H21z'/%3E%3Crect%20x='62'%20y='8'%20width='13'%20height='56'/%3E%3Cpath%20d='M75%2030L96%208h16L86%2036z'/%3E%3Cpath%20d='M84%2031l28%2033H96L75%2043z'/%3E%3C/g%3E%3C/svg%3E" />
+    <title>Estética Marques</title>
+    <!-- Favicon: o monograma EM embutido como SVG (data URI), sem arquivo extra -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20124%2072'%3E%3Crect%20width='124'%20height='72'%20rx='8'%20fill='%23000'/%3E%3Cpath%20fill='%23e4e6ea'%20transform='translate(14%200)%20skewX(-12)'%20d='M18%208H50V19H21V30.5H44V41.5H21V53H50V64H18L8%2054V18ZM56%208H68L84%2030L100%208H112V64H100V28L84%2050L68%2028V64H56Z'/%3E%3C/svg%3E" />
     <!-- As fontes (Saira Extra Condensed + Manrope) vêm do pacote @fontsource, importado no
          src/main.js: ficam dentro do build e funcionam sem internet. -->
     <!-- Tema: este script roda antes do CSS desenhar a página, para não "piscar" no tema errado.
@@ -31,7 +31,7 @@
   </head>
 
   <body>
-    <!-- Logo em SVG reaproveitável: desenhado uma vez aqui e usado com <use href="#pk-monograma">
+    <!-- Logo em SVG reaproveitável: desenhado uma vez aqui e usado com <use href="#monograma">
          no topo, no rodapé e na abertura. As cores do cromo vêm de variáveis CSS (mudam com o tema).
          Não é display:none de propósito: gradientes dentro de um SVG escondido não pintam. -->
     <svg class="sprite-svg" aria-hidden="true" focusable="false">
@@ -67,11 +67,11 @@
       <symbol id="ic-atendimento" viewBox="0 0 24 24"><path d="M9 4h6v3H9z" /><path d="M7 5.5H5V21h14V5.5h-2" /><path d="M8.5 12l2.2 2.2L15.5 9.5" /><path d="M8.5 17.5h7" /></symbol>
       <symbol id="ic-painel" viewBox="0 0 24 24"><path d="M4 20V4" /><path d="M4 20h16" /><path d="M8 16v-4M12 16V8M16 16v-6" /></symbol>
       <symbol id="ic-recolher" viewBox="0 0 24 24"><path d="M14 6l-6 6 6 6" /><path d="M20 6l-6 6 6 6" /></symbol>
-      <symbol id="pk-monograma" viewBox="0 0 124 72">
+      <symbol id="monograma" viewBox="0 0 124 72">
         <!-- sem "fill" aqui: a cor vem do CSS (.logo-svg), herdada pelo <use> -->
         <g>
           <g transform="translate(14 0) skewX(-12)">
-            <path fill-rule="evenodd" d="M8 8H46L56 18V32L46 42H21V64H8ZM21 19V31H40L43 28V22L40 19ZM62 8H75V30L96 8H112L87.2 34.7L112 64H96L75 43V64H62Z" shape-rendering="geometricPrecision" />
+            <path fill-rule="evenodd" d="M18 8H50V19H21V30.5H44V41.5H21V53H50V64H18L8 54V18ZM56 8H68L84 30L100 8H112V64H100V28L84 50L68 28V64H56Z" shape-rendering="geometricPrecision" />
           </g>
         </g>
       </symbol>
@@ -97,10 +97,10 @@
         </span>
       </div>
       <p class="abertura-marca" aria-hidden="true">
-        <span class="abertura-pk"
-          ><span><svg class="logo-svg"><use href="#pk-monograma" /></svg></span
+        <span class="abertura-monograma"
+          ><span><svg class="logo-svg"><use href="#monograma" /></svg></span
         ></span>
-        <span class="abertura-nome"><span>Estética Automotiva</span></span>
+        <span class="abertura-nome"><span>Estética Marques</span></span>
       </p>
       <!-- Carregamento do modelo 3D (progresso real; só aparece nas versões com o modelo) -->
       <div class="abertura-progresso" aria-hidden="true">
@@ -126,8 +126,8 @@
         <span class="btn-menu-icone" aria-hidden="true"></span>
         <span class="btn-menu-texto">Menu</span>
       </button>
-      <a class="marca-topo" href="#/inicio" aria-label="PK Estética Automotiva: ir para o início">
-        <svg class="logo-svg" aria-hidden="true" focusable="false"><use href="#pk-monograma" /></svg>
+      <a class="marca-topo" href="#/inicio" aria-label="Estética Marques: ir para o início">
+        <svg class="logo-svg" aria-hidden="true" focusable="false"><use href="#monograma" /></svg>
       </a>
     </div>
     <!-- Fundo escuro atrás da gaveta: tocar nele fecha o menu -->
@@ -140,11 +140,11 @@
       <!-- Topo do menu: logo + botão de recolher. Fica SEMPRE visível (mesmo em telas baixas),
            para o menu recolhido nunca ficar sem o botão de expandir. -->
       <div class="barra-cabeca">
-        <a class="marca" href="#/inicio" aria-label="PK Estética Automotiva: ir para o início">
+        <a class="marca" href="#/inicio" aria-label="Estética Marques: ir para o início">
           <svg class="marca-logo logo-svg" aria-hidden="true" focusable="false">
-            <use href="#pk-monograma" />
+            <use href="#monograma" />
           </svg>
-          <span class="marca-texto" aria-hidden="true">Estética<br />Automotiva</span>
+          <span class="marca-texto" aria-hidden="true">Estética<br />Marques</span>
         </a>
         <!-- Recolher/expandir: aria-expanded diz se o menu está aberto (com os nomes) -->
         <button
@@ -250,7 +250,7 @@
     <!-- tabindex="-1" permite que o link "Pular para o conteúdo" coloque o foco aqui -->
     <main id="conteudo" tabindex="-1">
       <!-- O h1 é o nome do site; cada página tem o seu h2 -->
-      <h1 class="visualmente-oculto">PK Estética Automotiva</h1>
+      <h1 class="visualmente-oculto">Estética Marques</h1>
       <!-- ===================== 1. INÍCIO ===================== -->
       <section id="inicio" class="secao" aria-labelledby="inicio-titulo">
         <div class="hero">
@@ -947,7 +947,7 @@
 
         <div class="fidelidade-grade">
           <article id="cartao-fidelidade" class="cartao-fidelidade">
-            <h3>PK Club</h3>
+            <h3>Marques Club</h3>
             <p>A cada 5 procedimentos, ganhe um polimento de refino grátis.</p>
             <!-- 5 carimbos fixos; o JS marca os conquistados com a classe "carimbado" -->
             <ol
@@ -973,7 +973,7 @@
           </article>
 
           <div class="fidelidade-info">
-            <h3>Como funciona o PK Club</h3>
+            <h3>Como funciona o Marques Club</h3>
             <ul class="detalhe-lista">
               <li>
                 Contam carimbo: <strong>Lavagem Técnica</strong>,
@@ -1138,8 +1138,8 @@
     <!-- ===================== RODAPÉ ===================== -->
     <footer class="rodape">
       <p class="rodape-marca" aria-hidden="true">
-        <svg class="logo-svg"><use href="#pk-monograma" /></svg>
-        <span class="rodape-nome">Estética Automotiva</span>
+        <svg class="logo-svg"><use href="#monograma" /></svg>
+        <span class="rodape-nome">Estética Marques</span>
       </p>
       <p>
         <strong>Integrantes:</strong> Henrique Mota Monteiro, João Pedro Duarte
@@ -1150,6 +1150,12 @@
         Trabalho final da disciplina
         <strong>Desenvolvimento de Interfaces</strong>,
         <time datetime="2026">2026</time>
+      </p>
+      <p>
+        Desenvolvido com auxílio do
+        <a href="https://claude.com/claude-code" target="_blank" rel="noopener">Claude Code</a>
+        (IA da Anthropic); o registro dos prompts está no
+        <a href="https://github.com/LucasOlvrAndrade/estetica-marques" target="_blank" rel="noopener">repositório do GitHub</a>.
       </p>
       <p>
         <strong>Créditos das APIs:</strong>
@@ -1334,7 +1340,7 @@
       <form id="form-nps" method="dialog" class="formulario">
         <h2 id="nps-titulo">Como foi o serviço?</h2>
         <fieldset class="nps-escala">
-          <legend>Qual a probabilidade de você indicar a PK Estética Automotiva a um amigo?</legend>
+          <legend>Qual a probabilidade de você indicar a Estética Marques a um amigo?</legend>
           <div id="nps-opcoes" class="nps-opcoes"></div>
           <p class="nps-extremos" aria-hidden="true"><span>0 = nada provável</span><span>10 = muito provável</span></p>
         </fieldset>

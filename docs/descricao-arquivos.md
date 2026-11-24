@@ -17,8 +17,8 @@ As setas indicam quem importa quem.
 | `src/js/acompanhamento.js` | `Acompanhamento` | Página Atendimento (avançar etapas, foto por etapa, entrega) e página Acompanhamento do cliente (linha do tempo, %, previsão); avisos de "pronto" e NPS | `etapasDe`, `progressoDe`, `proximoPasso` |
 | `src/js/rotas.js` | `Rotas` | Páginas por hash (`#/agendar`): mostra uma seção por vez, Voltar/F5, título da aba, foco no título; menu lateral recolhível (salvo no LocalStorage) e gaveta no celular | `ir`, `atual`, `aoTrocarPagina`, `PAGINAS` |
 | `src/js/movimento.js` | `Movimento` | Acabamento de movimento: contadores do hero, comparador antes × depois, cursor e botões magnéticos; Lenis + GSAP ScrollTrigger (só desktop com mouse, sem "reduzir movimento") | `iniciar`, `contar` |
-| `src/assets/logo/*.svg` | (nenhum) | Monograma PK cromado e logo completo (o site usa a cópia embutida no `index.html`) | (nenhuma) |
-| `src/js/fidelidade.js` | `Fidelidade` | Cartão PK Club: carimbos, "faltam X", recompensa, resgate e histórico | `textoStatus`, `iniciar` |
+| `src/assets/logo/*.svg` | (nenhum) | Monograma EM cromado e logo completo (o site usa a cópia embutida no `index.html`) | (nenhuma) |
+| `src/js/fidelidade.js` | `Fidelidade` | Cartão Marques Club: carimbos, "faltam X", recompensa, resgate e histórico | `textoStatus`, `iniciar` |
 | `src/js/historico.js` | `Historico` | Histórico com filtros, lembrete de manutenção, pesquisa NPS, painel de métricas e dados de demonstração | `calcularMetricas`, `abrirNps`, `montarDemo` |
 | `src/js/modelo3d.js` | `Modelo3D` | Carrega o Civic 3D (Draco), centraliza, orienta a frente e aplica os materiais (pintura com verniz trocada no shader, cromados, vidro fumê). Usado pela abertura e pelo Início | `carregar`, `COMPRIMENTO` |
 | `src/js/intro3d.js` | `Intro3D` | Cena cinematográfica da abertura (câmera em dolly, neon, holofote, bloom) | `criar`, `suportado` |

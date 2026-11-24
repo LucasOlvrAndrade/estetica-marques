@@ -1,4 +1,4 @@
-# Heurísticas de Nielsen: PK Estética Automotiva
+# Heurísticas de Nielsen: Estética Marques
 
 Revisão do app com base nas 10 heurísticas de usabilidade de Jakob Nielsen.
 Para cada uma: como foi aplicada e onde está na interface. A coluna "O que faltava"

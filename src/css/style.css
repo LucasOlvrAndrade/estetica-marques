@@ -1,5 +1,5 @@
 /* =========================================================================
-   PK Estética Automotiva: style.css
+   Estética Marques: style.css
 
    Identidade "BLACK CHROME" (direção B, "Neon Garage"): pretos em camadas,
    CROMO nos títulos, frisos e no logo, e UM acento só, o VERDE NEON
@@ -501,7 +501,7 @@ main {
   font-size: var(--texto-xs);
 }
 
-/* "PK" enorme, só o contorno: assinatura no fim da página */
+/* "EM" enorme, só o contorno: assinatura no fim da página */
 .rodape-marca {
   margin-bottom: var(--esp-8);
   color: transparent;
@@ -844,13 +844,13 @@ main {
   position: relative;
   margin: 0;
   isolation: isolate;
-  overflow: hidden; /* o "PK" de fundo nunca passa da borda deste bloco */
+  overflow: hidden; /* o "EM" de fundo nunca passa da borda deste bloco */
 }
 
-/* "PK" gigante só no contorno atrás do carro (a marca como cenário)
+/* "EM" gigante só no contorno atrás do carro (a marca como cenário)
    + luz de estúdio no chão, onde o carro "pisa" */
 .hero-carro::before {
-  content: 'PK';
+  content: 'EM';
   position: absolute;
   inset: 0 0 18%;
   z-index: -1;
@@ -1041,13 +1041,13 @@ main {
   pointer-events: none;
 }
 
-.abertura-pk,
+.abertura-monograma,
 .abertura-nome {
   display: block;
   overflow: hidden; /* máscara da revelação */
 }
 
-.abertura-pk > span,
+.abertura-monograma > span,
 .abertura-nome > span {
   display: inline-block;
   transform: translateY(110%);
@@ -1058,12 +1058,12 @@ main {
   transition-delay: 150ms;
 }
 
-.abertura--marca .abertura-pk > span,
+.abertura--marca .abertura-monograma > span,
 .abertura--marca .abertura-nome > span {
   transform: none;
 }
 
-.abertura-pk {
+.abertura-monograma {
   color: var(--cor-acento);
   font-family: var(--fonte-display);
   font-size: clamp(4rem, 3rem + 8vw, 9rem);
@@ -4547,7 +4547,7 @@ legend {
   fill: url(#grad-cromo-fixo);
 }
 
-.abertura-pk .logo-svg {
+.abertura-monograma .logo-svg {
   width: clamp(160px, 28vw, 340px);
   margin: 0 auto;
 }

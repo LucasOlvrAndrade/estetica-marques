@@ -1086,7 +1086,7 @@ export const App = (function () {
 
   /**
    * Abertura: o carro surge no escuro, dá a partida (faróis + painel de marchas e VTEC),
-   * a marca PK aparece e a "porta de garagem" sobe revelando o site.
+   * a marca EM aparece e a "porta de garagem" sobe revelando o site.
    * Cena Three.js com o modelo 3D (no celular, com qualidade reduzida); aparelhos que não
    * aguentam (sem WebGL, pouca memória, conexão lenta) usam o carro em Canvas 2D.
    * Pode ser pulada a qualquer momento (botão, Esc, roda do mouse ou toque).
@@ -1225,7 +1225,7 @@ export const App = (function () {
       });
       if (segundos * escala > 0.45) abertura.classList.add('abertura--ligada'); // painel acende na partida
       atualizarPainel(motor);
-      // A marca PK sobe da máscara (no 3D, só no fim, para não cobrir o carro)
+      // A marca EM sobe da máscara (no 3D, só no fim, para não cobrir o carro)
       if (segundos * 1000 > (duracaoMs === DURACAO_3D_MS ? duracaoMs * 0.72 : 1100)) abertura.classList.add('abertura--marca');
       if (segundos * 1000 >= duracaoMs) {
         encerrar();

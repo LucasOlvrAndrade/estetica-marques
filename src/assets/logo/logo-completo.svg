@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 72" role="img" aria-labelledby="t">
-  <title id="t">PK Estética Automotiva</title>
+  <title id="t">Estética Marques</title>
   <!-- Versão completa: monograma cromado + nome em caixa alta, com um friso e um fio de neon.
        O nome usa a Saira Extra Condensed (a fonte do site); sem ela, cai numa condensada do sistema. -->
   <defs>
@@ -19,11 +19,11 @@
   </defs>
   <g fill="url(#cromo)">
     <g transform="translate(14 0) skewX(-12)">
-      <path fill-rule="evenodd" d="M8 8H46L56 18V32L46 42H21V64H8ZM21 19V31H40L43 28V22L40 19ZM62 8H75V30L96 8H112L87.2 34.7L112 64H96L75 43V64H62Z" />
+      <path fill-rule="evenodd" d="M18 8H50V19H21V30.5H44V41.5H21V53H50V64H18L8 54V18ZM56 8H68L84 30L100 8H112V64H100V28L84 50L68 28V64H56Z" />
     </g>
   </g>
   <text x="140" y="40" fill="url(#cromo)" font-family="'Saira Extra Condensed', 'Arial Narrow', sans-serif"
-    font-size="34" font-weight="800" letter-spacing="3">ESTÉTICA AUTOMOTIVA</text>
+    font-size="34" font-weight="800" letter-spacing="3">ESTÉTICA MARQUES</text>
   <rect x="140" y="52" width="370" height="2" fill="url(#friso)" />
   <rect x="140" y="52" width="40" height="2" fill="#39ff88" />
 </svg>

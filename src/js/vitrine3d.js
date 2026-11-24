@@ -32,7 +32,7 @@ export const Vitrine3D = (function () {
     opcoes = opcoes || {};
     const estado = { giro: GIRO_REFERENCIA };
 
-    // alpha: fundo transparente (aparece o "PK" e a luz verde do CSS atrás do carro)
+    // alpha: fundo transparente (aparece o "EM" e a luz verde do CSS atrás do carro)
     const celular = Boolean(opcoes.celular);
     const renderizador = new THREE.WebGLRenderer({ canvas: canvas, antialias: !celular, alpha: true });
     renderizador.setPixelRatio(Math.min(window.devicePixelRatio || 1, celular ? 1.5 : 2)); // menos pixels no celular

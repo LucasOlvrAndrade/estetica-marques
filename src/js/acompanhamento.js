@@ -235,7 +235,7 @@ export const Acompanhamento = (function () {
       // Todo procedimento entregue vale 1 carimbo; só o prêmio resgatado (R$ 0,00) não conta
       if (servico && !agendamento.fidelidade) {
         AppStorage.adicionarCarimbo(id, servico.id);
-        UI.toast('Entregue! +1 carimbo no cartão PK Club.', { tipo: 'sucesso' });
+        UI.toast('Entregue! +1 carimbo no cartão Marques Club.', { tipo: 'sucesso' });
       } else {
         UI.toast('Serviço entregue.', { tipo: 'sucesso' });
       }
@@ -372,10 +372,10 @@ export const Acompanhamento = (function () {
       const servico = Servicos.obter(a.servicoId);
       if (a.status === S.PRONTO && a.levaTraz) {
         UI.toast('Seu veículo está a caminho!', { tipo: 'sucesso' });
-        UI.notificar('Seu veículo está a caminho!', (servico ? servico.nome : 'Serviço') + ' concluído na PK Estética.');
+        UI.notificar('Seu veículo está a caminho!', (servico ? servico.nome : 'Serviço') + ' concluído na Estética Marques.');
       } else if (a.status === S.PRONTO) {
         UI.toast('Seu veículo está pronto! Já pode retirar.', { tipo: 'sucesso' });
-        UI.notificar('Seu veículo está pronto para retirada!', (servico ? servico.nome : 'Serviço') + ' concluído na PK Estética.');
+        UI.notificar('Seu veículo está pronto para retirada!', (servico ? servico.nome : 'Serviço') + ' concluído na Estética Marques.');
       }
       if (a.status === S.ENTREGUE && !AppStorage.listarAvaliacoes().some((av) => av.agendamentoId === a.id)) {
         Historico.abrirNps(a.id);

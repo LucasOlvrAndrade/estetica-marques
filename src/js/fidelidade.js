@@ -1,7 +1,7 @@
 /**
  * fidelidade.js: Fidelidade
  *
- * Cartão PK Club: 5 carimbos (um por PROCEDIMENTO entregue, qualquer serviço ou pacote;
+ * Cartão Marques Club: 5 carimbos (um por PROCEDIMENTO entregue, qualquer serviço ou pacote;
  * o próprio prêmio resgatado não conta) valem um Polimento de Refino grátis.
  * Mostra os carimbos (os novos entram com animação), quanto falta, o estado
  * "Recompensa disponível", o botão de resgate e o histórico.

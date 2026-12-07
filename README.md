@@ -22,6 +22,7 @@ Identidade **Black Chrome**: pretos em camadas, títulos e logo cromados, um ún
 | Lucas de Oliveira Andrade | [@LucasOlvrAndrade](https://github.com/LucasOlvrAndrade) |
 | Lucas Martins Barreto | [@LucasBarretoDev-eng](https://github.com/LucasBarretoDev-eng) |
 | Yuri Marques Oliveira | [@yuriyz22](https://github.com/yuriyz22) |
+| Sara Rebeca do Rosario Soraes | [@Sara-Rebec](https://github.com/Sara-Rebec)
 
 ## Funcionalidades
 

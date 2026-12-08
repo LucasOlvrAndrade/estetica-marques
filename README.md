@@ -1,6 +1,6 @@
 # Estética Marques
 
-Trabalho final da disciplina **Desenvolvimento de Interfaces** (2026).
+Trabalho final das disciplinas **Desenvolvimento de Interfaces** e **Engenharia de Requisitos** (2026).
 
 
 Aplicação web de uma estética automotiva: o cliente descobre o serviço certo para o carro, vê o preço
